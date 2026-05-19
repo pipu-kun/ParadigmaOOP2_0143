@@ -21,3 +21,8 @@ class derived : public base1 {
             cout << "halo saya function dari derived class" << endl;
         }
 };
+
+int main(){
+    derived a;
+    a.perkenalan();
+}
