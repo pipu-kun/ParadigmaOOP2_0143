@@ -12,4 +12,9 @@ class orang {
 
 };
 
-class pekerja : public orang {};
+class pekerja : public orang {
+    public:
+        pekerja(int pumur) : orang(pumur) {
+            
+        }
+};
