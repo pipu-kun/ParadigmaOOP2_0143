@@ -11,6 +11,6 @@ class base final {
 class base1 {
     public:
         virtual void perkenalan() {
-            
+            cout << "halo saya function dari base class" << endl;
         }
 };
