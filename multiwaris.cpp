@@ -18,3 +18,7 @@ class pekerja : public orang {
             cout << "pekerja dibuat dengan umur " << umur << endl;
         }
 };
+
+class pelajar : public orang {
+    
+};
