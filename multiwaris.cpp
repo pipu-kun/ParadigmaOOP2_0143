@@ -33,4 +33,6 @@ class budi : public pekerja, public pelajar {
         }
 };
 
-int main(){}
+int main(){
+    budi a();
+}
