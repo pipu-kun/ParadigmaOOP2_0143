@@ -7,3 +7,10 @@ class base final {
             cout << "halo saya function dari base class" << endl;
         }
 };
+
+class base1 {
+    public:
+        virtual void perkenalan() {
+            
+        }
+};
