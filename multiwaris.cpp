@@ -11,3 +11,5 @@ class orang {
         
 
 };
+
+class pekerja : public orang {};
