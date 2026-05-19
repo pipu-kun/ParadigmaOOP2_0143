@@ -3,5 +3,7 @@ using namespace std;
 
 class base final {
     public:
-        virtual void perkenalan() {}
+        virtual void perkenalan() {
+            cout << "halo saya function dari base class" << endl;
+        }
 };
