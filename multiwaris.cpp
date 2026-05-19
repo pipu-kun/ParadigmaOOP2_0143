@@ -15,6 +15,6 @@ class orang {
 class pekerja : public orang {
     public:
         pekerja(int pumur) : orang(pumur) {
-            
+            cout << "pekerja dibuat dengan umur " << umur << endl;
         }
 };
