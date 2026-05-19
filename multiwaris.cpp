@@ -25,3 +25,8 @@ class pelajar : public orang {
             cout << "pelajar dibuat dengan umur " << umur << endl;
         }
 };
+
+class budi : public pekerja, public pelajar {
+    public:
+        
+};
